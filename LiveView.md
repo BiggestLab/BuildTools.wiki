@@ -52,3 +52,8 @@ asdf plugin add elixir https://github.com/asdf-vm/asdf-elixir.git
 asdf install elixir latest
 asdf global elixir latest
 ```
+
+6. Install PostreSQL in your system:
+```
+sudo apt install postgresql postgresql-contrib
+```
