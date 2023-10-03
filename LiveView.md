@@ -58,3 +58,11 @@ asdf global elixir latest
 sudo apt install postgresql postgresql-contrib
 sudo systemctl start postgresql.service
 ```
+
+7. Create a user with a new database in PortgreSQL:
+```
+sudo -i -u postgres
+create user your_name with encrypted password 'your_password'
+sudo -u your_name psql your_db
+```
+Replace your_name, your_password and your_db with the names and password you want.
