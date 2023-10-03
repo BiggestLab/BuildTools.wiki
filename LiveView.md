@@ -56,4 +56,5 @@ asdf global elixir latest
 6. Install PostreSQL in your system:
 ```
 sudo apt install postgresql postgresql-contrib
+sudo systemctl start postgresql.service
 ```
