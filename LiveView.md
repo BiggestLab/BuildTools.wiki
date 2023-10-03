@@ -33,14 +33,15 @@ DOCUMENTATION INFORMATION (See: /home/morgan/.asdf/plugins/erlang/kerl-home/buil
                    xmllint is missing.
                    The documentation cannot be built.
 ```
-
-
-<br>
+If using fish:
 Add these lines to config.fish:
 
 ``` export JAVAC="/usr/bin/javac"
 export WX_CONFIG="/usr/local/bin/wx-config"
 export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"```
 
-
+4. Activate the latest installed Erlang version:
+```
+asdf global erlang latest
+```
 
