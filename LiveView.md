@@ -99,3 +99,9 @@ Replace your_name, your_password and your_db with the names and password you wan
 mix phx.new my_app --live
 
 ```
+9. Edit the dev.exs file in your new project "config" folder. Change these lines to contain your data:
+```
+username: "...",
+password: "...",
+database: "...",
+```
