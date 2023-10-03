@@ -76,7 +76,7 @@ sudo -u postgres createdb sammy
 ```
 Access the new database with the new user
 ```
-sudo -u jero psql mydb
+sudo -u myusername psql mydb
 ```
 Then update the user/role
 ```
