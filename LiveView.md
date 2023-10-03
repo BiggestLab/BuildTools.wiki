@@ -46,3 +46,9 @@ export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"
 asdf global erlang latest
 ```
 
+5. Install elixir in asdf with these commands: 
+```
+asdf plugin add elixir https://github.com/asdf-vm/asdf-elixir.git
+asdf install elixir latest
+asdf global elixir latest
+```
