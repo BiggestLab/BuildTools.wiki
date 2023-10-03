@@ -88,7 +88,7 @@ sudo -u myusername psql mydb
 ```
 Then update the user/role
 ```
-ALTER USER mtusername WITH PASSWORD 'password';
+ALTER USER myusername WITH PASSWORD 'password';
 ```
 
 Replace your_name, your_password and your_db with the names and password you want.
@@ -104,4 +104,23 @@ mix phx.new my_app --live
 username: "...",
 password: "...",
 database: "...",
+```
+
+10. Now run:
+
+```
+mix ecto.create
+```
+If there is an error saying no user/role exist then repeat these step
+
+```
+sudo -u postgres createdb mydb
+```
+Access the new database with the new user
+```
+sudo -u myusername psql mydb
+```
+Then update the user/role
+```
+ALTER USER myusername WITH PASSWORD 'password';
 ```
