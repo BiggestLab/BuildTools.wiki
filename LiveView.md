@@ -61,9 +61,22 @@ sudo systemctl start postgresql.service
 
 7. Create a user with a new database in PortgreSQL:
 ```
-sudo -u postgres psql
-create user your_name with encrypted password 'your_password'
-create database mydb;
-grant all privileges on database mydb to myuser;
+sudo -i -u postgres
+psql
+createuser --interactive or sudo -u postgres createuser --interactive
 ```
+Out should look like this:
+Output
+Enter name of role to add: sammy
+Shall the new role be a superuser? (y/n) y
+
+Create new database
+```sudo -u postgres createdb sammy
+```
+Access the new database with the new user
+```
+sudo -u jero psql mydb
+```
+
+
 Replace your_name, your_password and your_db with the names and password you want.
