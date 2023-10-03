@@ -9,3 +9,10 @@
       asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
       asdf install erlang latest
    ```
+   If an error like this pops up: 
+Add these lines to config.fish: export JAVAC="/usr/bin/javac"
+export WX_CONFIG="/usr/local/bin/wx-config"
+export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"
+
+
+
