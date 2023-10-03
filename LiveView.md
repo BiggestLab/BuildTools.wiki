@@ -71,12 +71,16 @@ Enter name of role to add: sammy
 Shall the new role be a superuser? (y/n) y
 
 Create new database
-```sudo -u postgres createdb sammy
+```
+sudo -u postgres createdb sammy
 ```
 Access the new database with the new user
 ```
 sudo -u jero psql mydb
 ```
-
+Then update the user/role
+```
+ALTER USER jero WITH PASSWORD 'jero';
+```
 
 Replace your_name, your_password and your_db with the names and password you want.
