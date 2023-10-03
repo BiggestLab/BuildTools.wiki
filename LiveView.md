@@ -9,7 +9,8 @@
       asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
       asdf install erlang latest
    ```
-   If an error like this pops up: <br> ``` erlang/kerl-home/builds/asdf_26.1.1/otp_build_26.1.1.log)
+   If an error like this pops up: <br> <br>
+ ``` erlang/kerl-home/builds/asdf_26.1.1/otp_build_26.1.1.log)
  * jinterface     : No Java compiler found
  * odbc           : ODBC library - link check failed
 
