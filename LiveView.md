@@ -11,7 +11,6 @@
    ```
    If an error like this pops up:
 
-
  ``` erlang/kerl-home/builds/asdf_26.1.1/otp_build_26.1.1.log)
  * jinterface     : No Java compiler found
  * odbc           : ODBC library - link check failed
@@ -34,7 +33,10 @@ DOCUMENTATION INFORMATION (See: /home/morgan/.asdf/plugins/erlang/kerl-home/buil
                    xmllint is missing.
                    The documentation cannot be built.```
 
-Add these lines to config.fish:``` export JAVAC="/usr/bin/javac"
+
+Add these lines to config.fish:
+
+``` export JAVAC="/usr/bin/javac"
 export WX_CONFIG="/usr/local/bin/wx-config"
 export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"```
 
