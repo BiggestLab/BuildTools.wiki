@@ -80,7 +80,7 @@ sudo -u jero psql mydb
 ```
 Then update the user/role
 ```
-ALTER USER jero WITH PASSWORD 'jero';
+ALTER USER mtusername WITH PASSWORD 'password';
 ```
 
 Replace your_name, your_password and your_db with the names and password you want.
