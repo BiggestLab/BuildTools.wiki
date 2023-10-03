@@ -121,3 +121,16 @@ Then update the user/role
 ```
 ALTER USER myusername WITH PASSWORD 'password';
 ```
+
+11. Once that is done you can run this command to start the server: 
+
+```
+ mix phx.server
+```
+
+(Optional)
+12. You can install inotify-tools for live code updates:
+
+```
+apt-get install inotify-tools
+```
