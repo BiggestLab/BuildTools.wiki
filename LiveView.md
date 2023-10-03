@@ -31,9 +31,11 @@ DOCUMENTATION INFORMATION (See: /home/morgan/.asdf/plugins/erlang/kerl-home/buil
                    xsltproc is missing.
                    fop is missing.
                    xmllint is missing.
-                   The documentation cannot be built.```
+                   The documentation cannot be built.
+```
 
 
+<br>
 Add these lines to config.fish:
 
 ``` export JAVAC="/usr/bin/javac"
