@@ -38,7 +38,8 @@ Add these lines to config.fish:
 
 ``` export JAVAC="/usr/bin/javac"
 export WX_CONFIG="/usr/local/bin/wx-config"
-export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"```
+export KERL_CONFIGURE_OPTIONS="--with-javac=$JAVAC --with-wx-config=$WX_CONFIG"
+```
 
 4. Activate the latest installed Erlang version:
 ```
