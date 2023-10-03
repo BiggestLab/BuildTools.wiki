@@ -113,9 +113,6 @@ mix ecto.create
 ```
 If there is an error saying no user/role exist then repeat these step
 
-```
-sudo -u postgres createdb mydb
-```
 Access the new database with the new user
 ```
 sudo -u myusername psql mydb
