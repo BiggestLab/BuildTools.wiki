@@ -92,3 +92,9 @@ ALTER USER mtusername WITH PASSWORD 'password';
 ```
 
 Replace your_name, your_password and your_db with the names and password you want.
+
+8. Now run this command to create the Phoenix project: 
+
+```
+mix archive.install hex phx_new
+```
