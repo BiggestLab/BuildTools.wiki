@@ -63,6 +63,7 @@ sudo systemctl start postgresql.service
 ```
 sudo -i -u postgres
 create user your_name with encrypted password 'your_password'
-sudo -u your_name psql your_db
+create database mydb;
+grant all privileges on database mydb to myuser;
 ```
 Replace your_name, your_password and your_db with the names and password you want.
