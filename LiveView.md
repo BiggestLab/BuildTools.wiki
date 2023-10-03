@@ -67,12 +67,12 @@ createuser --interactive or sudo -u postgres createuser --interactive
 ```
 Out should look like this:
 Output
-Enter name of role to add: sammy
+Enter name of role to add: myusername
 Shall the new role be a superuser? (y/n) y
 
 Create new database
 ```
-sudo -u postgres createdb sammy
+sudo -u postgres createdb mydb
 ```
 Access the new database with the new user
 ```
