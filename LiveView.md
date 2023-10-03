@@ -63,10 +63,13 @@ sudo systemctl start postgresql.service
 ```
 sudo -i -u postgres
 psql
+```
+Create a new user:
+```
 createuser --interactive 
 ```
 
-or in the terminal
+or you can run this command in the terminal
 ```
 sudo -u postgres createuser --interactive
 ```
