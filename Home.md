@@ -1,5 +1,5 @@
 Welcome to the BuildTools wiki!
 
-[Erlang/OTP](Erlang)
+[Installing Erlang/OTP using Kerl](Erlang)
 
-[LiveView](LiveView)
+[Installing Erlang/OTP and Elixir using asdf, installing LiveView](LiveView) 
