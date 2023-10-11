@@ -52,6 +52,12 @@ asdf plugin add elixir https://github.com/asdf-vm/asdf-elixir.git
 asdf install elixir latest
 asdf global elixir latest
 ```
+Also install rebar to use with the new Erlang installation:
+```
+asdf plugin add rebar
+asdf install rebar latest
+asdf global rebar latest
+```
 
 6. Install PostreSQL in your system:
 ```
