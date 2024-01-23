@@ -56,5 +56,5 @@ Now we're going to do the same thing for tests.
 #   ecto_repos: [MyApp.Repo]
 ```
 
-Now when you run ```mix test``` it should work without setting up the database. There will be a warning at the beginning of the test but you can ignore it.
+Now when you run ```mix test``` it should work without having to setup the database. There will be a warning at the beginning of the test but you can ignore it.
 
