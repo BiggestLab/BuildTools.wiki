@@ -1,5 +1,7 @@
 # Removing database dependencies from Phoenix live view projects
 
+This assumes you've generate a phoenix project without the ```--no-ecto``` option. Otherwise if you are looking to build a project without ecto then just add that option to ```mix phx.new``
+
 1. Comment out or delete the database configurations in config/dev.exs: 
 ```
 # config :my_app, MyApp.Repo,
