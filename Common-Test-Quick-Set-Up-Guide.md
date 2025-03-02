@@ -62,7 +62,7 @@ This should result in one passing test and one failing test. By default, rebar3 
 
 For each test case, a dedicated process is spawned to execute the test case function. A test's success or failure depends on whether the test process terminates normally or encounters an error that causes it to exit with a reason other than normal. As shown in the previous code snippet, the `test_case_b/1` function will cause its dedicated process to fail and exit with a reason, resulting in a failed test case. This means, for it to be considered a proper test case, you'd want to make sure The return value of a successful test case is irrelevant, although there are specific return values that can trigger certain actions. These will be covered later.
 
-![[Pasted image 20250224173611.png]]
+![alt text](https://www.erlang.org/doc/apps/common_test/assets/tc_execution.gif "Title")
 https://www.erlang.org/doc/apps/common_test/getting_started_chapter.html#introduction-for-newcomers
 
 ## Define a test case group 
