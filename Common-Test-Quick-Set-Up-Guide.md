@@ -4,14 +4,6 @@
 
 Note that this guide will use the default rabar3 built in common test runner.
 
-
-- [[#Prerequisites]]
-- [[#Setting up a simple test Suite]]
-- [[#Define a test case group]]
-- [[#Set up functions]]
-- [[#Creating nodes for testcases]]
-- [[#Resources]]
-
 ## Prerequisites
 - Erlang 25 and above
 - An application using rebar3 as the build tool
